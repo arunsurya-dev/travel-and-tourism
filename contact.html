@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact page</title>
+</head>
+<style>
+     *
+    { 
+        margin: 0;
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background: linear-gradient(to right,rgb(33, 144, 137),rgb(148, 108, 108),rgb(71, 93, 135));
+    }
+    .navbar {
+        background-color: rgb(12, 133, 36);
+        padding: 20px;
+        justify-content: space-between;
+        display: flex;
+        text-align: center;
+        gap: 12px;
+    }
+    .logo { 
+        color: rgb(22, 3, 3); 
+        font-size: 25px; 
+        font-weight: bold; 
+    }
+    ul { 
+        display: flex; 
+        gap: 35px; 
+        list-style: none; 
+        flex-wrap: wrap; 
+    }
+    ul li a { 
+        text-decoration: none; 
+        font-size: 19px; 
+        color: white; 
+    }
+    ul li a:hover { 
+        background-color: rgb(36, 130, 164);
+        color: azure;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .Contact{
+        background-color: rgb(116, 76, 135);
+        padding: 30px;
+        width: 600px;
+        border-radius: 10px;
+        box-shadow: 0 3px 13px;
+        margin: auto;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .Contact h1{
+        color: rgb(10, 3, 15);
+        font-weight: bold;
+        font-size: 20px;
+        text-align: center;
+    }
+    .Contact label{
+        font-size: 20px;
+        display: block;
+        color: black;
+        padding: 20px 15px;
+    }
+    .Contact-form input,
+    .Contact-form textarea{
+        width: 100%;
+        padding: 20px;
+        margin-bottom: 15px;
+        border: 1px solid black;
+        border-radius: 5px;
+        font-size: 15px;
+    }
+    .Contact-form button{
+        background-color: rgb(135, 7, 9);
+        width: 100%;
+        font-size: 15px;
+        font-weight: bold;
+        border-radius: 10px;
+        border: none;
+        padding: 15px;
+    }
+    .Contact-form button:hover{
+        background-color: rgb(24, 126, 149);
+        color: azure;
+        border-radius: 5px;
+    }
+    footer{
+        background-color: rgb(30, 175, 175);
+        padding: 10px 5px;
+        display: block;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 30px;
+        margin-top: 30px;
+    }
+    .footer-column{
+        min-width: 180px;
+    }
+    h2{
+        color:  rgb(196, 30, 46);
+        margin-bottom: 15px;
+        font-size: 25px;
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+    }
+    .footer-column ul li{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        color: black;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+    }
+    .Copyright{
+        color: rgb(14, 13, 16);
+        text-align: center;
+        font-size: 15px;
+        border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <body>
+     <nav class="navbar">
+        <div class="logo">Asia Odyssey Travel</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    <div class="Contact">
+        <h1>Tell Your Contact information</h1>
+        <form class="Contact-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+
+            <label for="nationality">Nationality</label>
+            <input type="text" id="nationality" placeholder="Enter your nation">
+
+            <label for="email">Email</label>
+            <input type="text" id="email" placeholder="Enter your full mail">
+
+            <label for="message">message</label>
+            <textarea name="message" id="message" placeholder="Write your message here...."></textarea>
+
+            <label for="phone">Phone No</label>
+            <input type="text" id="phone" placeholder="Enter your phone number">
+            <button type="submit">Plan my Trip</button>
+        </form>
+    </div>
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Company Information</h2>
+                <ul>
+                    <li><a href="#">chairman</a></li>
+                    <li><a href="#">vice-chairman</a></li>
+                    <li><a href="#">Our Team</a></li>
+                    <li><a href="#">Agent Enquiry</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Quick links</h2>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <ul>
+                   <li>Email : service@asiaodysseytravel.com</li>
+                   <li>Tele : +852 5394 6901</li>
+                   <li>Address : Chengdu Office- Suite 0689, Unit 1, Laifeng Rd, Wuhou District, Chengdu City</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Social media links</h2>
+                <ul>
+                   <li><a href="#">Facebook</a></li>
+                   <li><a href="#">Twitter</a></li>
+                   <li><a href="#">Instagram</a></li>
+                   <li><a href="#">YouTube</a></li>
+                   <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="Copyright">
+                <p>Copyright © 2010-2026. All rights reserved.</p>
+            </div>
+     </footer>
+</body>
+</html>

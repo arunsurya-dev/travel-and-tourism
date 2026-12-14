@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart page</title>
+</head>
+<style>
+    *
+    { 
+        margin: 0;
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    body {
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background: linear-gradient(to right,rgb(33, 144, 137),rgb(148, 108, 108),rgb(71, 93, 135));
+    }
+    .navbar {
+        background-color: rgb(12, 133, 36);
+        padding: 20px;
+        justify-content: space-between;
+        display: flex;
+        text-align: center;
+        gap: 12px;
+    }
+    .logo { 
+        color: rgb(22, 3, 3); 
+        font-size: 25px; 
+        font-weight: bold; 
+    }
+    ul { 
+        display: flex; 
+        gap: 35px; 
+        list-style: none; 
+        flex-wrap: wrap; 
+    }
+    ul li a { 
+        text-decoration: none; 
+        font-size: 19px; 
+        color: white; 
+    }
+    ul li a:hover { 
+        background-color: rgb(36, 130, 164);
+        color: azure;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .cart-container{
+        width: 85%;
+        margin: 35px auto;
+    }
+    .page-title{
+        margin-bottom: 20px;
+    }
+    .page-title h1{
+        font-size: 32px;
+        margin-bottom: 5px;
+    }
+    .page-title p{
+        font-size: 16px;
+        margin-top: 25px;
+        color: rgb(117, 64, 11);
+    }
+    .cart-layout{
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 20px;
+        align-items: start;
+    }
+    .cart-items{
+        background-color: rgb(168, 175, 175);
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    .cart-heading{
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 18px;
+        padding-bottom: 15px;
+        border-bottom: 1px solid blue;
+    }
+    .cart-heading span{
+        color: brown;
+    }
+    .Place{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 0;
+        border-bottom: 1px solid brown;
+    }
+    .Place img{
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+    .place-details{
+        flex: 1;
+    }
+    .place-details h3{
+        font-size: 19px;
+        margin-bottom: 5px;
+    }
+    .place-details p{
+        color: blue;
+        margin-bottom: 10px;
+    }
+    .price{
+        font-weight: bold;
+        color: red;
+    }
+    .travelers{
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-top: 11px;
+    }
+    .travelers button{
+        width: 26px;
+        height: 26px;
+        border: 1px solid aquamarine;
+        background-color: white;
+        border-radius: 50%;
+        cursor: pointer;
+    }
+    .travelers button:hover{
+        color: blue;
+        border-radius: 8px;
+        border: 1px solid #333;
+        cursor: pointer;
+    }
+    .travelers span{
+        font-size: 14px;
+        font-weight: bold;
+    }
+    .remove{
+        color: brown;
+        display: flex;
+        text-align: right;
+        text-decoration: none;
+        display: grid;
+        width: 600px;
+    }
+    .order-summary{
+        background-color: rgb(72, 151, 168);
+        padding: 24px;
+        border-radius: 12px;
+        height: fit-content;
+    }
+    .order-summary h2{
+        font-size: 20px;
+        margin-bottom: 19px;
+    }
+    .summary-row{
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 17px;
+        font-size: 15px;
+        color: coral;
+    }
+    .Summary-row total{
+        border-top: 1px solid blue;
+        padding-top: 18px;
+        font-size: 18px;color: darkmagenta;
+        font-weight: bold;
+        color: darkkhaki;
+    }
+    .summary-row span{
+        color: rgb(36, 45, 170);
+    }
+    .coupon{
+        display: flex;
+        gap: 8px;
+        margin: 19px 0;
+    }
+    .coupon input{
+        width: 100%;
+        padding: 12px;
+        border: 1px solid whitesmoke;
+        border-radius: 6px;
+        outline: none;
+    }
+    .coupon button{
+        padding: 13px 15px;
+        background-color: bisque;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .checkout{
+        width: 100%;
+        padding: 15px;
+        background-color: rgb(189, 19, 53);
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .continue{
+        display: block;
+        text-align: center;
+        margin-top: 14px;
+        text-decoration: none;
+        color: blue;
+        font-size: 17px;
+    }
+    footer{
+        background-color: rgb(30, 175, 175);
+        padding: 10px 5px;
+        display: block;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 30px;
+        margin-top: 30px;
+    }
+    .footer-column{
+        min-width: 180px;
+    }
+    h2{
+        color:  rgb(196, 30, 46);
+        margin-bottom: 15px;
+        font-size: 25px;
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+    }
+    .footer-column ul li{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        color: black;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+    }
+    .Copyright{
+        color: rgb(15, 14, 15);
+        text-align: center;
+        font-size: 15px;
+        border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">Asia Odyssey Travel</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    <main class="cart-container">
+        <div class="page-title">
+            <h1>Trip cart</h1>
+            <p>You have 3 places in your trip cart</p>
+        </div>
+        <div class="cart-layout">
+            <section class="cart-items">
+                <div class="cart-heading">
+                    <h2>Your trip</h2>
+                    <span>3 Places</span>
+                </div>
+
+                 <article class="Place">
+                    <img src="https://www.asiaodysseytravel.com/images/asia-tours/japan-tours/universal-studios-japan-700-1.jpg" alt-Japan">
+                    <div class="trip-details">
+                        <h3>Japan</h3>
+                        <p>Our 9-day at 3 star tour per person.</p>
+                        <div class="price">$3,890</div>
+                        <div class="travelers">
+                            <button type="button">-</button>
+                            <span>1</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                <a href="#" class="remove">Remove</a>
+                </article>
+
+                <article class="Place">
+                    <img src="https://www.asiaodysseytravel.com/images/video-cover-image/11-days-western-central-bhutan-tour-video-banner.jpg" alt-Bhutan">
+                    <div class="trip-details">
+                        <h3>Bhutan</h3>
+                        <p>10 nights at 3 Star Standard Hotel.</p>
+                        <div class="price">$2,490</div>
+                        <div class="travelers">
+                            <button type="button">-</button>
+                            <span>1</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                <a href="#" class="remove">Remove</a>
+                </article>
+
+                <article class="Place">
+                    <img src="https://www.asiaodysseytravel.com/images/asia-tours/vietnam-tours/halong-bay-700-4.jpg" alt-Vietnam">
+                    <div class="trip-details">
+                        <h3>Vientnam</h3>
+                        <p>10 nights at 3 Star Standard Hotel.</p>
+                        <div class="price">$4,890</div>
+                        <div class="travelers">
+                            <button type="button">-</button>
+                            <span>1</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+                <a href="#" class="remove">Remove</a>
+                </article>
+            </section>
+
+            <aside class="order-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>$11,270</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Taxes and Fees</span>
+                    <span>$500</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Discount</span>
+                    <span>$200</span>
+                </div>
+
+                <div class="coupon">
+                    <input type="text" placeholder="Enter your coupon code">
+                    <button type="button">Apply</button>
+                </div>
+
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span>$11,570</span>
+                </div>
+                <button class="checkout" type="button">Proceed to checkout</button>
+                
+                <a href="#" class="continue"><--- continue shopping</a>
+            </aside>
+        </div>
+        </main>
+  
+     <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Company Information</h2>
+                <ul>
+                    <li><a href="#">chairman</a></li>
+                    <li><a href="#">vice-chairman</a></li>
+                    <li><a href="#">Our Team</a></li>
+                    <li><a href="#">Agent Enquiry</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Quick links</h2>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <ul>
+                   <li>Email : service@asiaodysseytravel.com</li>
+                   <li>Tele : +852 5394 6901</li>
+                   <li>Address : Chengdu Office- Suite 0689, Unit 1, Laifeng Rd, Wuhou District, Chengdu City</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Social media links</h2>
+                <ul>
+                   <li><a href="#">Facebook</a></li>
+                   <li><a href="#">Twitter</a></li>
+                   <li><a href="#">Instagram</a></li>
+                   <li><a href="#">YouTube</a></li>
+                   <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="Copyright">
+                <p>Copyright © 2010-2026. All rights reserved.</p>
+            </div>
+    </footer>
+</body>
+</html>

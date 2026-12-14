@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>travel page</title>
+</head>
+<style>
+    *
+    { 
+        margin: 0;
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background-color: white;
+    }
+    .navbar {
+        background-color: rgb(12, 133, 36);
+        padding: 20px;
+        justify-content: space-between;
+        display: flex;
+        text-align: center;
+        gap: 12px;
+    }
+    .logo { 
+        color: rgb(22, 3, 3); 
+        font-size: 25px; 
+        font-weight: bold; 
+    }
+    ul { 
+        display: flex; 
+        gap: 35px; 
+        list-style: none; 
+        flex-wrap: wrap; 
+    }
+    ul li a { 
+        text-decoration: none; 
+        font-size: 19px; 
+        color: white; 
+    }
+    ul li a:hover { 
+        background-color: rgb(36, 130, 164);
+        color: azure;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .nav-btn { 
+        width: 150px; 
+        margin-top: 0;
+    }
+    .travel-section{
+        padding: 50px 30px;
+        text-align: center;
+    }
+    h1{
+        color: blue;
+        font-size: 30px;
+        font-weight: bold;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    p{
+        color: rgb(88, 4, 8);
+        font-size: 15px;
+        margin-top: 10px;
+        margin-bottom: 25px;
+    }
+    .travel-section h2{
+        font-size: 20px;
+        font-weight: bold;
+        color: black;
+        margin-bottom: 30px;
+    }
+    .travel-container{
+        display: flex;
+        grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
+        gap: 30px;
+    }
+    .travel-card{
+        background: linear-gradient(to right,rgb(33, 144, 137),rgb(130, 98, 112),rgb(71, 93, 135));
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(180, 1, 1, 0.5);
+        transition: 0.5s;
+    }
+    .travel-card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 3px 15px orange;
+    }
+    .travel-card img{
+        width: 100%;
+    }
+    button{
+        border-radius: 10px;
+        padding: 20px;
+        font-size: 15px;
+        margin-top: 20px;
+        background:linear-gradient(90deg,rgb(151, 99, 8),rgb(216, 209, 202));
+        cursor: pointer;
+    }
+    footer{
+        background-color: rgb(30, 175, 175);
+        padding: 10px 5px;
+        display: block;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 30px;
+        margin-top: 30px;    }
+    .footer-column{
+        min-width: 180px;
+    }
+    h2{
+        color:  rgb(196, 30, 46);
+        margin-bottom: 15px;
+        font-size: 25px;
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+    }
+    .footer-column ul li{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        color: black;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+    }
+    .Copyright{
+        color: rgb(18, 17, 18);
+        text-align: center;
+        font-size: 15px;
+        border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">Asia Odyssey Travel</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+     <section class="travel-section">
+        <h1>Pick Your Asia Destinations: Your Way, Your Fun</h1>
+        <p>Explore the full spectrum of Asia across 20+ countries! First, narrow down your ideas through vastness (East, Southeast, South, and Central Asia), then focus on your favorite destination. We show you BEST and AUTHENTIC. Wander through timeless heritage of China, Japan, Uzbekistan; enjoy modern vibe of Singapore and Malaysia, or escape to the soulful sanctuaries of Bhutan and Cambodia. Now, discover our Top 10 Asian Destinations - endless travel possibilities. Diverse Asia, your way!</p>
+        <div class="travel-container">
+        <div class="travel-card">
+        <img src="https://www.asiaodysseytravel.com/images/asia-tours/japan-tours/universal-studios-japan-700-1.jpg" alt-Japan">
+        <h2>Japan Travel</h2>
+        <p>Enjoy US$150 OFF our 7-day tour or US$200 OFF our 9-day tour per person.</p>
+        <h3>US$3,890per person Early bird</h3>
+        <button>Book Now</button>
+        </div>
+
+        <div class="travel-card">
+        <img src="https://www.asiaodysseytravel.com/images/china-tours/group-tours/mutianyu-great-wall-700-6.jpg" alt-China">
+        <h2>China Travel</h2>
+        <p>Explore Beijing, and Shanghai for less this winter, with fewer crowds, lower prices.</p>
+        <h3>From US$1,020 per person</h3>
+        <button>Book Now</button>
+        </div>
+
+        <div class="travel-card">
+        <img src="https://www.asiaodysseytravel.com/images/video-cover-image/11-days-western-central-bhutan-tour-video-banner.jpg" alt-Bhutan">
+        <h2>Bhutan Travel</h2>
+        <p>10 nights at 3 Star Standard Hotel.</p>
+        <h3>From USD2,490 per person</h3>
+        <button>Book Now</button>
+        </div>
+
+        <div class="travel-card">
+        <img src="https://www.asiaodysseytravel.com/images/asia-tours/vietnam-tours/halong-bay-700-4.jpg" alt-Vietnam">
+        <h2>Vientnam Travel</h2>
+        <p>10 nights at 3 Star Standard Hotel.</p>
+        <h3>US$4,890per person Early bird</h3>
+        <button>Book Now</button>
+        </div>
+
+        <div class="travel-card">
+        <img src="https://www.asiaodysseytravel.com/images/asia-tours/banner/uzbekistan-tours-1920-1-1.jpg" alt-Uzbekistan">
+        <h2>Uzbakistan Travel</h2>
+        <p>Uzbekistan & Turkmenistan in 11 Days: Blue Domes & a Night at Darvaza.</p>
+        <h3>From USD2,190 per person</h3>
+        <button>Book Now</button>
+        </div>
+
+        <div class="travel-card">
+        <img src="https://www.asiaodysseytravel.com/images/asia-tours/banner/malaysia-tours-1920-1.jpg" alt-Malaysia">
+        <h2>Malaysia Travel</h2>
+        <p>Find Your Vacation Packages to Malaysia. Itineraries from 4 to 12 days, covering iconic destinations across Peninsular Malaysia (West Malaysia) and Borneo (East Malaysia)..</p>
+        <h3>US$1,890per person Early bird</h3>
+        <button>Book Now</button>
+        </div>
+
+        <div class="travel-card">
+        <img src="https://cdn.getyourguide.com/image/format=avif%2Cfit=cover%2Cgravity=auto%2Cquality=60%2Cwidth=1920%2Cheight=1080/dam/colton-duke-pit2V7NJ_e4-unsplash-Header-Desktop.jpg" alt-Thailand">
+        <h2>Thailand Travel</h2>
+        <p> Thailand in 11 Days: Blue Domes & a Night at Darvaza.</p>
+        <h3>US$1,990per person Early bird</h3>
+        <button>Book Now</button>
+        </div>
+        </div>
+     </section>
+
+     <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Company Information</h2>
+                <ul>
+                    <li><a href="#">chairman</a></li>
+                    <li><a href="#">vice-chairman</a></li>
+                    <li><a href="#">Our Team</a></li>
+                    <li><a href="#">Agent Enquiry</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Quick links</h2>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <ul>
+                   <li>Email : service@asiaodysseytravel.com</li>
+                   <li>Tele : +852 5394 6901</li>
+                   <li>Address : Chengdu Office- Suite 0689, Unit 1, Laifeng Rd, Wuhou District, Chengdu City</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Social media links</h2>
+                <ul>
+                   <li><a href="#">Facebook</a></li>
+                   <li><a href="#">Twitter</a></li>
+                   <li><a href="#">Instagram</a></li>
+                   <li><a href="#">YouTube</a></li>
+                   <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="Copyright">
+                <p>Copyright © 2010-2026. All rights reserved.</p>
+            </div>
+     </footer>
+</body>
+</html>

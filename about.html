@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About page</title>
+</head>
+<style>
+    *
+    { 
+        margin: 0;
+        padding: 0; 
+        box-sizing: border-box; 
+    }
+    body {
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        background-color: white;
+    }
+    .navbar {
+        background-color: rgb(12, 133, 36);
+        padding: 20px;
+        justify-content: space-between;
+        display: flex;
+        text-align: center;
+        gap: 12px;
+    }
+    .logo { 
+        color: rgb(22, 3, 3); 
+        font-size: 25px; 
+        font-weight: bold; 
+    }
+    ul { 
+        display: flex; 
+        gap: 35px; 
+        list-style: none; 
+        flex-wrap: wrap; 
+    }
+    ul li a { 
+        text-decoration: none; 
+        font-size: 19px; 
+        color: white; 
+    }
+    ul li a:hover { 
+        background-color: rgb(36, 130, 164);
+        color: azure;
+        border-radius: 10px;
+        padding: 10px;
+    }
+    .Info-section{
+        padding: 40px 30px;
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        display: block;
+    }
+    .Info-section h1{
+        font-size: 30px;
+        margin-bottom: 30px;
+        margin-top: 30px;
+        color: black;
+    }
+    .info-container{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
+        gap: 20px;
+    }
+    .info-card{
+        background-color: rgb(172, 109, 165);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 20px rgba(35 32 30);
+        transition: 0.5s;
+        margin-bottom: 30px;
+    }
+    .info-card h2{
+        margin-bottom: 30px;
+        color: rgb(183, 212, 212);
+    }
+    .info-card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 3px 15px red;
+    }
+    .img{
+        width: 100%;
+    }
+    footer{
+        background-color: rgb(30, 175, 175);
+        padding: 10px 5px;
+        display: block;
+    }
+    .footer-container{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+        margin-bottom: 30px;
+        margin-top: 30px;
+    }
+    .footer-column{
+        min-width: 180px;
+    }
+    h2{
+        color:  rgb(196, 30, 46);
+        margin-bottom: 15px;
+        font-size: 25px;
+    }
+    .footer-column ul{
+        list-style: none;
+        display: block;
+    }
+    .footer-column ul li{
+        margin-bottom: 20px;
+        margin-top: 20px;
+        color: black;
+    }
+    .footer-column ul li a{
+        text-decoration: none;
+        color: black;
+    }
+    .Copyright{
+        color: rgb(20, 19, 20);
+        text-align: center;
+        font-size: 15px;
+        border-top: 1px solid grey;
+    }
+</style>
+<body>
+    <nav class="navbar">
+        <div class="logo">Asia Odyssey Travel</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    <section class="Info-section">
+        <img src="https://www.asiaodysseytravel.com/images/china-tours/banner/asia-odyssey-travel-banner-1920-14.webp" alt-Tourism">
+        <h1>Why choose Us</h1>
+        <div class="info-container">
+            <div class="info-card">
+                <h2>About Asia Odyssey Travel: An Asia Tour Company Since 2010</h2>
+                <p>We've been specialized in offering tour packages to China & Asia for 16 yearsSince 2010, Asia Odyssey Travel has grown from a local beginning in Tibet into an online-first agency, headquartered in China and backed by 14 local offices across China, the Himalayas, Southeast Asia, and Japan. With 180+ English-speaking advisors, expert local guides, and 24/7 support, we deliver authentic, value-driven experiences and maintain top ratings on TripAdvisor and Trustpilot.That first chapter was Tibet Odyssey Tours, a local agency built alongside experienced Tibetan guides and drivers. As the team grew and our routes expanded, Tibet Odyssey Tours became Asia Odyssey Travel. We named it “Odyssey” because building a company you can trust is itself a long journey — and we are still on that path, so you can rely on us when you travel.We promise to look after you, your family, or your group at every step. With more than 180 English-speaking advisors, expert local guides, and 24/7 support, we stay with you from the first question to the last day of your trip. Whether you choose a classic private tour, a small-group tour, or a tailor-made trip in Asia and China, we are here to help you travel with confidence.The Odyssey now continues in Africa. We have partnered with a local travel team that has more than 20 years of on-the-ground experience, combining that expertise with the personalized service our travelers expect. Whether you hope to visit the Pyramids of Giza in Egypt, cruise the Nile, cross the Sahara, wander the medinas of Morocco’s imperial cities, or set out on a wildlife safari in East or Southern Africa, we will shape the journey around you.</p>
+            </div>
+        </div>
+        <img src="https://www.asiaodysseytravel.com/images/about-us/asia-odyssey-travel-2025.jpg" alt-Tourism">
+    </section>
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h2>Company Information</h2>
+                <ul>
+                    <li><a href="#">chairman</a></li>
+                    <li><a href="#">vice-chairman</a></li>
+                    <li><a href="#">Our Team</a></li>
+                    <li><a href="#">Agent Enquiry</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Quick links</h2>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Contact details</h2>
+                <ul>
+                   <li>Email : service@asiaodysseytravel.com</li>
+                   <li>Tele : +852 5394 6901</li>
+                   <li>Address : Chengdu Office- Suite 0689, Unit 1, Laifeng Rd, Wuhou District, Chengdu City</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h2>Social media links</h2>
+                <ul>
+                   <li><a href="#">Facebook</a></li>
+                   <li><a href="#">Twitter</a></li>
+                   <li><a href="#">Instagram</a></li>
+                   <li><a href="#">YouTube</a></li>
+                   <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="Copyright">
+                <p>Copyright © 2010-2026. All rights reserved.</p>
+            </div>
+     </footer>
+</body>
+</html>
